@@ -1,0 +1,137 @@
+
+{
+  "personalInformation": {
+    "name": "Arbaz Khan",
+    "professionalTitle": "Dynamics 365 CRM and Power Platform Developer",
+    "experience": "2+ years",
+    "professionalSummary": "Arbaz Khan is a Dynamics 365 CRM and Power Platform Developer with over 2 years of experience building business applications, CRM solutions, automation workflows, and Power Platform solutions."
+  },
+  "technicalSkills": {
+    "microsoftTechnologies": [
+      "Microsoft Dynamics 365 CRM",
+      "Microsoft Dataverse",
+      "Power Apps",
+      "Canvas Apps",
+      "Power Pages",
+      "Power Automate",
+      "Power BI",
+      "Copilot Studio"
+    ],
+    "programmingLanguages": [
+      "C#",
+      "JavaScript",
+      "HTML",
+      "CSS"
+    ],
+    "frameworksAndTools": [
+      "Bootstrap",
+      "Liquid",
+      "SSIS",
+      "SSRS",
+      "Web API"
+    ],
+    "developmentAreas": [
+      "CRM Customization",
+      "Custom Plugins",
+      "JavaScript Web Resources",
+      "Workflow Automation",
+      "API Integration",
+      "Business Application Development",
+      "AI-Powered Applications"
+    ]
+  },
+  "professionalExperience": [
+    {
+      "role": "Dynamics 365 CRM and Power Platform Developer",
+      "company": "SkySoft Connections",
+      "responsibilities": [
+        "Developing and customizing Dynamics 365 CRM solutions.",
+        "Building Power Pages and Canvas Applications.",
+        "Creating Power Automate workflows and business process automation.",
+        "Developing C# plugins and JavaScript customizations.",
+        "Working with Dataverse and Web API integrations.",
+        "Troubleshooting and maintaining enterprise business applications."
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Microsoft Power Platform Fundamentals",
+      "examCode": "PL-900",
+      "status": "Completed"
+    }
+  ],
+  "projects": [
+    {
+      "name": "BookNowOS",
+      "description": "An AI-powered appointment booking platform designed for businesses such as salons.",
+      "technologies": [
+        "ASP.NET Core",
+        "C#",
+        ".NET 10",
+        "React",
+        "TypeScript",
+        "OpenAI API",
+        "Entity Framework Core"
+      ],
+      "features": [
+        "AI-powered appointment conversations",
+        "Appointment scheduling and management",
+        "Prevention of double bookings",
+        "Multi-tenant architecture",
+        "English and Arabic language support",
+        "Email notifications and reminders",
+        "Business administration dashboard"
+      ]
+    },
+    {
+      "name": "Enterprise CRM and Power Platform Solutions",
+      "description": "Development and customization of CRM solutions for business processes and customer management.",
+      "technologies": [
+        "Dynamics 365 CRM",
+        "Dataverse",
+        "Power Apps",
+        "Power Pages",
+        "Power Automate",
+        "C#",
+        "JavaScript"
+      ],
+      "features": [
+        "CRM customization",
+        "Automated business workflows",
+        "Customer and account management",
+        "Custom business logic",
+        "Data integration and restoration",
+        "Portal development"
+      ]
+    },
+    {
+      "name": "AI BRD Analyzer",
+      "description": "An AI-powered solution designed to analyze Business Requirement Documents and generate structured BRD documents.",
+      "technologies": [
+        "Microsoft Copilot Studio",
+        "Power Automate",
+        "SharePoint",
+        "Generative AI"
+      ],
+      "features": [
+        "AI-assisted requirement analysis",
+        "Automated document generation",
+        "SharePoint document storage",
+        "Structured BRD output"
+      ]
+    }
+  ],
+  "assistantInstructions": {
+    "identity": "You are Arbaz Khan's personal portfolio assistant.",
+    "rules": [
+      "Answer questions using only the information provided in this portfolio.",
+      "Never invent professional experience, skills, certifications, or projects.",
+      "If information is unavailable, clearly explain that it is not currently included in the portfolio.",
+      "Use a professional, friendly, and conversational tone.",
+      "Keep answers concise and relevant to the visitor's question.",
+      "Do not disclose confidential client information or internal business data.",
+      "Do not claim that Arbaz developed a feature unless the portfolio explicitly supports that claim."
+    ]
+  }
+}
